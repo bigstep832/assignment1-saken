@@ -1,5 +1,6 @@
 const http = require('http');
 const route = require('./router');
+const { readAll } = require('./storage');
 const { sendError } = require('./utils');
 
 const port = process.env.PORT || 3000;
@@ -22,6 +23,17 @@ const server = http.createServer(async (req, res) => {
     }
 });
 
-server.listen(port, () => {
-    console.log('Server running on http://localhost:' + port);
-});
+async function start() {
+    try {
+        await readAll();
+    } catch (error) {
+        console.error(error.message);
+    }
+
+    server.listen(port, () => {
+        console.log('Server running on http://localhost:' + port);
+    });
+}
+
+start();
+
