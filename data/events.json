@@ -1,0 +1,47 @@
+[
+  {
+    "id": "304e3414-8058-4d2b-a165-6bf0f721f4c7",
+    "title": "AITU Tech Meetup",
+    "city": "Astana",
+    "date": "2027-01-24",
+    "capacity": 80,
+    "createdAt": "2026-12-20T15:03:17.902Z",
+    "updatedAt": "2026-12-20T15:03:17.902Z"
+  },
+  {
+    "id": "ad1ab589-6da7-4b7c-87af-3dd9dd027207",
+    "title": "Winter Book Fair",
+    "city": "Astana",
+    "date": "2027-02-06",
+    "capacity": 120,
+    "createdAt": "2026-12-20T15:03:17.902Z",
+    "updatedAt": "2026-12-20T15:03:17.902Z"
+  },
+  {
+    "id": "67edc887-2bbe-4080-9d26-6e3c247122e1",
+    "title": "Robotics Workshop",
+    "city": "Almaty",
+    "date": "2027-02-14",
+    "capacity": 40,
+    "createdAt": "2026-12-20T15:03:17.902Z",
+    "updatedAt": "2026-12-20T15:03:17.902Z"
+  },
+  {
+    "id": "77b74ee6-dc25-4e0e-8f12-0c8c8459986f",
+    "title": "Go Developer Meetup",
+    "city": "Karaganda",
+    "date": "2027-03-01",
+    "capacity": 60,
+    "createdAt": "2026-12-20T15:03:17.902Z",
+    "updatedAt": "2026-12-20T15:03:17.902Z"
+  },
+  {
+    "id": "e21990b4-38b6-42e0-9de4-fde3407ce92c",
+    "title": "Student Art Festival",
+    "city": "Kokshetau",
+    "date": "2027-03-12",
+    "capacity": 150,
+    "createdAt": "2026-12-20T15:03:17.902Z",
+    "updatedAt": "2026-12-20T15:03:17.902Z"
+  }
+]
